@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Zentube V2</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: #f8f9fa;
+      color: #202124;
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1e8e3e 0%, #137333 100%);
+      padding: 36px 24px;
+      text-align: center;
+      color: #fff;
+    }
+    header h1 { font-size: 22px; font-weight: 700; letter-spacing: 0.3px; }
+    header p  { font-size: 13px; opacity: 0.8; margin-top: 6px; }
+
+    main {
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 0 24px 60px;
+    }
+
+    section { margin-bottom: 36px; }
+
+    h2 {
+      font-size: 15px;
+      font-weight: 700;
+      color: #137333;
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #e8eaed;
+    }
+
+    p { font-size: 14px; color: #3c4043; margin-bottom: 10px; }
+
+    .highlight {
+      background: #e6f4ea;
+      border-left: 3px solid #1e8e3e;
+      border-radius: 4px;
+      padding: 14px 16px;
+      font-size: 14px;
+      color: #137333;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: #9aa0a6;
+      padding: 24px;
+      border-top: 1px solid #e8eaed;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🧘 Zentube V2 — Privacy Policy</h1>
+  <p>Last updated: June 2026</p>
+</header>
+
+<main>
+
+  <section>
+    <div class="highlight">
+      Zentube V2 does not collect, store, transmit, or share any personal data whatsoever.
+    </div>
+    <p>
+      This extension operates entirely within your browser. No information about you,
+      your browsing activity, or your YouTube usage is ever sent anywhere.
+    </p>
+  </section>
+
+  <section>
+    <h2>What the extension does</h2>
+    <p>
+      Zentube V2 adds a single toggle to your browser toolbar that lets you show or hide
+      YouTube comments on demand. When Zen mode is active, comments are hidden using
+      CSS injected into the YouTube page. A small visual indicator appears on screen
+      to confirm the mode is active.
+    </p>
+  </section>
+
+  <section>
+    <h2>Data storage</h2>
+    <p>
+      The extension stores one preference — whether Zen mode is enabled or disabled —
+      using <code>chrome.storage.local</code>. This data lives exclusively on your
+      device and is never transmitted outside of it.
+    </p>
+  </section>
+
+  <section>
+    <h2>Permissions used</h2>
+    <p><strong>storage</strong> — to remember your Zen mode preference across sessions.</p>
+    <p><strong>activeTab</strong> — to detect whether the currently active tab is a YouTube page, so the popup can update its state accordingly.</p>
+    <p><strong>scripting</strong> — to inject the content script into already-open YouTube tabs when the extension is first installed or enabled, so you don't need to manually refresh the page.</p>
+    <p>None of these permissions are used to read, record, or transmit any browsing data.</p>
+  </section>
+
+  <section>
+    <h2>Third-party services</h2>
+    <p>
+      Zentube V2 does not communicate with any external server, API, or third-party service.
+      There are no analytics, no crash reporting, and no remote configuration.
+    </p>
+  </section>
+
+  <section>
+    <h2>Changes to this policy</h2>
+    <p>
+      If the extension's functionality changes in a way that affects this policy,
+      this page will be updated. The "Last updated" date at the top will reflect any changes.
+    </p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>
+      If you have any questions about this privacy policy, you can open an issue on the
+      GitHub repository where this page is hosted.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  Zentube V2 · Chrome Extension · No data collected · No tracking
+</footer>
+
+</body>
+</html>
